@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "484222593373",
+    "project_id": "serveflow-ilfan-2026",
+    "storage_bucket": "serveflow-ilfan-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484222593373:android:ba1305a4f49a5aac0420b4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4MI1ppo5S75vHDSMAq_Ztory5Ozul7_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
